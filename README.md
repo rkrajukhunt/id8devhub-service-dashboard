@@ -19,6 +19,13 @@ Then open http://localhost:3000 (set `PORT` to change the port).
 npm test
 ```
 
+### Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rkrajukhunt/id8devhub-service-dashboard)
+
+`render.yaml` describes a free Render web service that runs `npm start`. On the free plan the service
+sleeps when idle, so the first request after a quiet spell can take up to a minute.
+
 ## What the page shows
 
 - **Needs attention** – written by the page itself. Each service's last 7 days are compared with the
