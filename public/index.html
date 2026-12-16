@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service health</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <div>
+        <h1>Service health</h1>
+        <p class="sub" id="subtitle">Loading…</p>
+      </div>
+    </header>
+
+    <form class="filters" id="filters" autocomplete="off">
+      <label>Service
+        <select id="f-service"><option value="all">All services</option></select>
+      </label>
+      <label>From <input type="date" id="f-from"></label>
+      <label>To <input type="date" id="f-to"></label>
+      <label class="grow">Search services
+        <input type="search" id="f-search" placeholder="Name or region">
+      </label>
+      <button type="button" id="f-reset">Reset</button>
+    </form>
+
+    <p class="error" id="error" role="alert" hidden></p>
+
+    <section aria-labelledby="h-attention">
+      <h2 id="h-attention">Needs attention</h2>
+      <div id="alerts" class="alerts"></div>
+    </section>
+
+    <section aria-label="Key numbers" class="tiles" id="tiles"></section>
+
+    <section class="charts">
+      <figure class="card">
+        <figcaption id="c1-title">Error rate per day</figcaption>
+        <div class="chart" id="chart-1"></div>
+      </figure>
+      <figure class="card">
+        <figcaption id="c2-title">Requests per day</figcaption>
+        <div class="chart" id="chart-2"></div>
+      </figure>
+    </section>
+
+    <section aria-labelledby="h-services" class="card">
+      <h2 id="h-services">Services</h2>
+      <p class="hint" id="table-hint"></p>
+      <div class="table-wrap">
+        <table id="services">
+          <thead>
+            <tr>
+              <th scope="col">Service</th>
+              <th scope="col">Status</th>
+              <th scope="col" class="num">Requests</th>
+              <th scope="col" class="num">Error rate</th>
+              <th scope="col" class="num">Error rate, recent vs before</th>
+              <th scope="col" class="num">p95, recent vs before</th>
+              <th scope="col" class="num">Cost</th>
+              <th scope="col" class="num">Cost / 1M req</th>
+              <th scope="col">Error rate by day</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <details class="card notes">
+      <summary id="notes-summary">Data notes</summary>
+      <p class="hint">Rows in the source file that were fixed, left out, or are missing for the selected view.</p>
+      <ul id="notes"></ul>
+    </details>
+  </main>
+  <div id="tooltip" class="tooltip" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

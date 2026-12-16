@@ -1,0 +1,14 @@
+{
+  "name": "service-dashboard",
+  "version": "1.0.0",
+  "description": "Morning dashboard for service usage: a small API and one page, no dependencies.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
