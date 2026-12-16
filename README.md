@@ -3,6 +3,9 @@
 The page an operations lead opens first: thirty days of usage for eight services, boiled down to
 "is anything getting worse, and where".
 
+**Live:** https://service-dashboard-rba9.onrender.com/ (free Render plan; the first load after a quiet
+spell can take up to a minute while it wakes up)
+
 ![Dashboard](docs/screenshot.png)
 
 ## Run it
